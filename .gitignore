@@ -1,0 +1,1 @@
+dist/\n.venv/\nnode_modules/\n.private/\n*.private.*\n.env*\n__pycache__/\n.DS_Store\n
