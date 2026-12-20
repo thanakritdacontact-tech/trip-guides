@@ -1,0 +1,291 @@
+{
+  "Magic Food Point": {
+    "body": "ศูนย์อาหารชั้น 1 ใกล้ประตู 8 เน้นราคาประหยัด",
+    "ref": "https://www.youtube.com/watch?v=gi7UjwTuslU",
+    "pic": "images/11-0.webp",
+    "source": "https://www.trip.com/moments/detail/bangkok-191-16674392/",
+    "location": "food-1-1"
+  },
+  "S&P": {
+    "body": "ข้าวจานเดียวและเบเกอรี อาคารหลัก ชั้น 3",
+    "ref": "https://suvarnabhumi.airportthai.co.th/service/shop-and-dine/detail/700",
+    "pic": "images/11-1.webp",
+    "source": "https://tabelog.com/thailand/A5601/A560122/56001159/dtlphotolst/smp2/",
+    "location": "food-1-2"
+  },
+  "China Town": {
+    "body": "ติ่มซำและอาหารจีน อาคารหลัก ชั้น 3",
+    "ref": "https://suvarnabhumi.airportthai.co.th/service/shop-and-dine/detail/645",
+    "pic": "images/11-2.webp",
+    "source": "https://www.wongnai.com/restaurants/3148im-china-town-restaurant-%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B8%B8%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4-%E0%B8%8A%E0%B8%B1%E0%B9%89%E0%B8%99-3/photos/9f47188acc96494d842dd0caef3f46f7",
+    "location": "food-1-3"
+  },
+  "KIN Japanese Restaurant": {
+    "body": "อาหารญี่ปุ่น ชั้น 3",
+    "ref": "https://suvarnabhumi.airportthai.co.th/service/shop-and-dine/detail/685",
+    "pic": "images/11-3.webp",
+    "source": "https://mgronline.com/travel/detail/9650000057471",
+    "location": "food-1-4"
+  },
+  "Burger King": {
+    "body": "เบอร์เกอร์และอาหารจานด่วน ชั้น 3",
+    "ref": "https://suvarnabhumi.airportthai.co.th/service/shop-and-dine/detail/640",
+    "pic": "images/11-4.webp",
+    "source": "https://my.trip.com/moments/detail/bang-bo-123314-14738131?locale=en-MY",
+    "location": "food-1-5"
+  },
+  "Bonchon": {
+    "body": "ไก่ทอด หลังผ่าน ตม. ฝั่งขาออกระหว่างประเทศ",
+    "ref": "https://www.wongnai.com/restaurants/229282Pv-bonchon-suvarnabhumi-airport/photos/cd04286108cf4338a2726ac2337b94f9",
+    "pic": "images/11-5.webp",
+    "source": "https://food.trueid.net/detail/kYgMvB7D43DK",
+    "location": "food-1-6"
+  },
+  "ฮวาซือ": {
+    "body": "บะหมี่คลุกถั่วและหมูสับ · ¥10–16",
+    "ref": "https://www.dianping.com/shop/2315611/photos/album",
+    "pic": "images/12-0.webp",
+    "source": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/344272.html",
+    "location": "food-2-1"
+  },
+  "อาฝู บะหมี่เก้าอี้": {
+    "body": "บะหมี่แห้ง นั่งเก้าอี้เตี้ยริมทาง",
+    "ref": "https://www.tiktok.com/@n.ppmint/video/7640068655744666898",
+    "pic": "images/12-1.webp",
+    "caption": "ภาพตัวอย่าง · อาฝู บะหมี่เก้าอี้",
+    "source": "https://www.sohu.com/a/401227950_120590817",
+    "location": "food-2-2"
+  },
+  "เจี้ยงหล่าวหมา": {
+    "body": "เกี๊ยวฉงชิ่งและเสี่ยวเมี่ยน · ¥19",
+    "ref": "https://m.dianping.com/shop/8358302?msource=applemaps",
+    "pic": "images/12-2.webp",
+    "source": "https://kr.trip.com/restaurant/china/chongqing/detail/restaurant-11573562/",
+    "location": "food-2-3"
+  },
+  "ซานเฉิงหล่าวถังโข่ว": {
+    "body": "ปลาต้มผักดองกับไก่คั่วพริก · ราว ¥76",
+    "ref": "https://www.tiktok.com/@delvineatandtravel/video/7598502731187342610",
+    "pic": "images/12-3.webp",
+    "source": "https://jp.trip.com/restaurant/china/chongqing/detail/restaurant-61345026/",
+    "location": "food-2-4"
+  },
+  "เยว่ปั้น": {
+    "body": "ปลาต้มผักกาดดอง ตึก D ชั้น 12",
+    "ref": "https://www.tiktok.com/@tolaktoola.travel/video/7649789003100671239",
+    "pic": "images/12-4.webp",
+    "source": "https://hk.trip.com/restaurant/china/chongqing/detail/yueban-45564981/",
+    "location": "food-2-5"
+  },
+  "จิ่วจิ่วโต้วฮวา": {
+    "body": "เต้าฮวยคาวกับข้าวและน้ำจิ้ม · ¥27",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/345682.html",
+    "pic": "images/13-1.webp",
+    "source": "https://hk.trip.com/restaurant/china/chongqing/detail/restaurant-380412/",
+    "location": "food-2-6"
+  },
+  "เพ่ยเจี่ย": {
+    "body": "หม้อไฟ หยิบบัตรคิวก่อน · ราว ¥114",
+    "ref": "https://www.dianping.com/shop/92726787/photos/album",
+    "pic": "images/12-6.webp",
+    "source": "https://www.cnpp100.com/shop/20308.html",
+    "location": "food-2-7"
+  },
+  "โจวซือซยง": {
+    "body": "หม้อไฟไตหมูสไลซ์ · ราว ¥78",
+    "ref": "https://m.dianping.com/shop/130452325?msource=applemaps",
+    "pic": "images/12-7.webp",
+    "source": "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-78684854/",
+    "location": "food-2-8"
+  },
+  "เหลียนเจี่ย": {
+    "body": "หม้อไฟรสจัด · ราว ¥85",
+    "ref": "https://m.dianping.com/shop/1441369394?msource=applemaps",
+    "pic": "images/12-8.webp",
+    "source": "https://www.bilibili.com/video/BV1xd7HzKEQ8/",
+    "location": "food-2-9"
+  },
+  "Sexy Tea": {
+    "body": "ชานมครีม · สั่งหวานน้อย 少糖",
+    "ref": "https://www.lemon8-app.com/@ponypaloy/7620786138709623314",
+    "pic": "images/18-0.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cha_Yan_Yue_Se,_Changsha,_China,_21_May_2021H.jpg",
+    "location": "food-2-10"
+  },
+  "CHAGEE": {
+    "body": "ชานมดอกมะลิ",
+    "pic": "images/13-5.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:20240817_Chagee_at_360_Shopping_Plaza_(Greenland_Metropolis).jpg",
+    "location": "food-2-11"
+  },
+  "โยเกิร์ตปั่น": {
+    "body": "โยเกิร์ตข้าวเหนียวม่วง",
+    "pic": "images/18-2.webp",
+    "source": "https://www.sfeshow.com/archives/32754",
+    "location": "food-2-12"
+  },
+  "เป้าซือฟู่": {
+    "body": "ขนมปังหมูหยองครีม",
+    "pic": "images/18-3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bao%27s_Pastry_at_Zhongguancun_(20221018162320).jpg",
+    "location": "food-2-13"
+  },
+  "ซานย่างจื่อ": {
+    "body": "ข้าวเหนียวปั้นแบบฉงชิ่ง",
+    "pic": "images/18-4.webp",
+    "caption": "ภาพตัวอย่าง · ซานย่างจื่อ",
+    "source": "https://www.xiachufang.com/recipe/107472462/",
+    "location": "food-2-14"
+  },
+  "เสี่ยวปอ โรงน้ำชา": {
+    "body": "ชาร้อนและของว่างใกล้หงหยาต้ง",
+    "pic": "images/18-5.webp",
+    "caption": "ภาพตัวอย่าง · เสี่ยวปอ โรงน้ำชา",
+    "source": "https://zhuanlan.zhihu.com/p/2018843122218573945",
+    "location": "food-2-15"
+  },
+  "เติ้งเติ้งเมี่ยน": {
+    "body": "บะหมี่เนื้อตุ๋น สาขาเจี่ยฟางเปย · ¥18",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/78803566.html",
+    "pic": "images/13-0.webp",
+    "source": "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-78803566/",
+    "location": "food-3-1"
+  },
+  "เหลียงซานจี": {
+    "body": "ไก่ตุ๋นหม้อใหญ่ ย่านหลี่จื่อป้า",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/8630921.html",
+    "pic": "images/13-3.webp",
+    "source": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/8630921.html",
+    "location": "food-3-4"
+  },
+  "หมี่ซื่อ หั่วอวี๋": {
+    "body": "หม้อไฟปลาพริกดอง",
+    "ref": "https://plat.dianping.com/app/femember-musteat-web/musteat-rank?notitlebar=1&ranktype=3&cityid=9",
+    "pic": "images/13-4.webp",
+    "caption": "ภาพตัวอย่าง · หมี่ซื่อ หั่วอวี๋",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%85%B8%E8%8F%9C%E9%B1%BC_Preserved_Mustard_Green_with_Fish_-_Charming_Spice_AUD24.80_(4104355401).jpg",
+    "location": "food-3-5"
+  },
+  "CHAGEE เอ๋อหลิ่ง": {
+    "body": "ชานมในย่านโรงงานเก่า",
+    "pic": "images/13-5.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:20240817_Chagee_at_360_Shopping_Plaza_(Greenland_Metropolis).jpg",
+    "location": "food-3-6"
+  },
+  "ซานเฉิงหยางโร่วก่วน": {
+    "body": "ซุปเนื้อแกะกับกับข้าว · ราว ¥60",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/330940.html",
+    "pic": "images/13-6.webp",
+    "source": "https://my.trip.com/restaurant/china/chongqing/detail/ShanCheng%20Mutton%20Guan-365670/",
+    "location": "food-3-7"
+  },
+  "ปลาห่อกระดาษอูซาน": {
+    "body": "ปลาอบซอสร้อน สั่งแบ่งกันได้",
+    "pic": "images/13-7.webp",
+    "caption": "ภาพตัวอย่าง · ปลาห่อกระดาษอูซาน",
+    "source": "https://www.nipic.com/show/25259061.html",
+    "location": "food-3-8"
+  },
+  "ซิ่วเหนียง": {
+    "body": "หม้อไฟเสียบไม้",
+    "pic": "images/13-8.webp",
+    "source": "https://www.amap.com/place/B0GU7RH0HO",
+    "location": "food-3-9"
+  },
+  "วั่งเอ่อร์": {
+    "body": "อาหารฟิวชันที่หลงเหมินฮ่าว ราคาค่อนข้างสูง",
+    "ref": "https://gs.ctrip.com/html5/you/foods/Chongqing158/78359883.html",
+    "pic": "images/14-3.webp",
+    "source": "https://gs.ctrip.com/html5/you/foods/Chongqing158/78359883.html",
+    "location": "food-4-4"
+  },
+  "ของกินเล่นในตรอกเซี่ยฮ่าวหลี่": {
+    "body": "เลือกร้านที่เปิดและมีลูกค้านั่ง เช็กเมนูกับราคาก่อนสั่ง",
+    "pic": "images/5-0.webp",
+    "caption": "ภาพประกอบบรรยากาศร้านริมทาง",
+    "location": "food-4-5"
+  },
+  "แผนสำรองเมื่อร้านเต็ม": {
+    "body": "รองท้องก่อน แล้วกินมื้อหลักหลังข้ามแม่น้ำ เลือกซุปอุ่น ๆ ที่ซานเฉิงหยางโร่วก่วน",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/330940.html",
+    "pic": "images/4-0.webp",
+    "caption": "ภาพประกอบฝั่งแม่น้ำแยงซี",
+    "location": "food-3-7"
+  },
+  "เสี่ยวเผิง": {
+    "body": "ไก่ตุ๋นไส้หมู รสจัด",
+    "ref": "https://k.sina.com.cn/article_1932066331_p7328fe1b02700jiq3.html",
+    "pic": "images/14-7.webp",
+    "caption": "ภาพตัวอย่าง · เสี่ยวเผิง",
+    "source": "https://k.sina.com.cn/article_1932066331_p7328fe1b02700jiq3.html",
+    "location": "food-4-8"
+  },
+  "เจียงเอ้อร์หวา": {
+    "body": "หม้อไฟเสียบไม้ สาขาถนนต้าถง",
+    "ref": "https://touch.travel.qunar.com/comment/10134272529",
+    "pic": "images/15-4.webp",
+    "source": "https://touch.travel.qunar.com/comment/10134272529",
+    "location": "food-5-5"
+  },
+  "เหยาจื่อชิว": {
+    "body": "หม้อไฟย่านชุมชน",
+    "ref": "https://m.dianping.com/shop/2573932?msource=applemaps",
+    "pic": "images/15-6.webp",
+    "source": "https://m.dianping.com/shop/2573932?msource=applemaps",
+    "location": "food-5-7"
+  },
+  "ฟ่างหนิวไจ่": {
+    "body": "บะหมี่แห้ง โซน A · ราว ¥18",
+    "pic": "images/15-7.webp",
+    "source": "https://touch.travel.qunar.com/comment/10141850379",
+    "location": "food-5-8"
+  },
+  "จูเอ๋อร์": {
+    "body": "บะหมี่เสี่ยวเมี่ยน",
+    "ref": "https://m.dianping.com/shop/3153046?msource=applemaps",
+    "pic": "images/15-8.webp",
+    "source": "https://note.com/lihaku_man/n/n5e188c98a9dc",
+    "location": "food-5-9"
+  },
+  "Huoyanli": {
+    "body": "บุฟเฟต์ที่ Raffles City ชั้น L2 ถามราคาหน้าร้าน",
+    "ref": "https://www.wongnai.com/reviews/2962c35bdebd4f17acc110c62f942b61",
+    "pic": "images/9-2.webp",
+    "source": "https://x.com/ImEarnEarn/status/1973006514186301886",
+    "location": "food-6-4"
+  },
+  "อวิ๋นเซิง": {
+    "body": "อาหารเสฉวนในห้าง วิวแม่น้ำ",
+    "ref": "https://you.ctrip.com/food/chongqing158/90681387-dianping169250726.html",
+    "pic": "images/16-4.webp",
+    "source": "https://you.ctrip.com/food/chongqing158/90681387-dianping169250726.html",
+    "location": "food-6-5"
+  },
+  "เสี่ยวต้าต่ง": {
+    "body": "เป็ดย่าง สาขาราฟเฟิลส์",
+    "ref": "https://www.tiktok.com/@travelwonders.th/video/7567812378994609429",
+    "pic": "images/16-5.webp",
+    "source": "https://touch.travel.qunar.com/comment/10124883642",
+    "location": "food-6-6"
+  },
+  "ศูนย์อาหารฉงชิ่ง": {
+    "body": "อาหารท้องถิ่นในอาคาร T3A เช็กเวลาเปิดหน้างาน",
+    "pic": "images/16-6.webp",
+    "source": "https://www.sohu.com/a/682810718_121123817",
+    "location": "food-6-7"
+  },
+  "McDonald’s": {
+    "body": "อยู่ก่อนผ่านจุดตรวจ เช็กเวลาที่เหลือก่อนสั่ง",
+    "ref": "https://tw.dragonpass.com.cn/airport/CKG/l11351275/",
+    "pic": "images/16-7.webp",
+    "source": "https://touch.travel.qunar.com/comment/10161787024",
+    "location": "food-6-8"
+  },
+  "Starbucks": {
+    "body": "กาแฟและขนมในโถงเช็กอิน",
+    "ref": "https://gs.ctrip.com/html5/you/foods/fooddetail/158/21702849.html",
+    "pic": "images/16-8.webp",
+    "source": "https://www.chinaairlinetravel.com/airport-guide/chongqing-jiangbei/foods.html",
+    "location": "food-6-9"
+  }
+}

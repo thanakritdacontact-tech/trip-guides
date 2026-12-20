@@ -1,0 +1,310 @@
+{
+  "food-1-1": {
+    "name": "Magic Food Point",
+    "url": "https://www.google.com/maps/search/?api=1&query=Magic%20Food%20Point%20Suvarnabhumi%20Airport"
+  },
+  "food-1-2": {
+    "name": "S&P",
+    "url": "https://www.google.com/maps/search/?api=1&query=S%26P%20Suvarnabhumi%20Airport%20Main%20Terminal%20Floor%203%20Entrance%205"
+  },
+  "food-1-3": {
+    "name": "China Town",
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20Town%20Restaurant%20Suvarnabhumi%20Airport%20Main%20Terminal%20Floor%203%20Entrance%204"
+  },
+  "food-1-4": {
+    "name": "KIN Japanese Restaurant",
+    "url": "https://www.google.com/maps/search/?api=1&query=KIN%20Japanese%20Restaurant%20Suvarnabhumi%20Airport%20Floor%203%20Entrance%206"
+  },
+  "food-1-5": {
+    "name": "Burger King",
+    "url": "https://www.google.com/maps/search/?api=1&query=Burger%20King%20Suvarnabhumi%20Main%20Terminal%20Floor%203%20Entrance%204"
+  },
+  "food-1-6": {
+    "name": "Bonchon",
+    "url": "https://www.google.com/maps/search/?api=1&query=Bonchon%20Suvarnabhumi%20International%20Departures"
+  },
+  "food-2-1": {
+    "name": "花市豌杂面(民生路店)",
+    "url": "https://uri.amap.com/marker?position=106.573662,29.555711&name=%E8%8A%B1%E5%B8%82%E8%B1%8C%E6%9D%82%E9%9D%A2%28%E6%B0%91%E7%94%9F%E8%B7%AF%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-2": {
+    "name": "阿福板凳面(解放碑店)",
+    "url": "https://uri.amap.com/marker?position=106.570532,29.557651&name=%E9%98%BF%E7%A6%8F%E6%9D%BF%E5%87%B3%E9%9D%A2%28%E8%A7%A3%E6%94%BE%E7%A2%91%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-3": {
+    "name": "酱老麻抄手重庆小面馆(解放碑总店)",
+    "url": "https://uri.amap.com/marker?position=106.570440,29.557563&name=%E9%85%B1%E8%80%81%E9%BA%BB%E6%8A%84%E6%89%8B%E9%87%8D%E5%BA%86%E5%B0%8F%E9%9D%A2%E9%A6%86%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-4": {
+    "name": "山城老堂口·1636重庆老菜(解放碑洪崖洞店)",
+    "url": "https://uri.amap.com/marker?position=106.579920,29.559222&name=%E5%B1%B1%E5%9F%8E%E8%80%81%E5%A0%82%E5%8F%A3%C2%B71636%E9%87%8D%E5%BA%86%E8%80%81%E8%8F%9C%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%B4%AA%E5%B4%96%E6%B4%9E%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-5": {
+    "name": "月半·川菜馆(解放碑店)",
+    "url": "https://uri.amap.com/marker?position=106.576642,29.557951&name=%E6%9C%88%E5%8D%8A%C2%B7%E5%B7%9D%E8%8F%9C%E9%A6%86%28%E8%A7%A3%E6%94%BE%E7%A2%91%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-6": {
+    "name": "九九豆花馆(解放碑步行街店)",
+    "url": "https://uri.amap.com/marker?position=106.584030,29.559113&name=%E4%B9%9D%E4%B9%9D%E8%B1%86%E8%8A%B1%E9%A6%86%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-7": {
+    "name": "珮姐老火锅(洪崖洞·全国总店)",
+    "url": "https://uri.amap.com/marker?position=106.581551,29.561464&name=%E7%8F%AE%E5%A7%90%E8%80%81%E7%81%AB%E9%94%85%28%E6%B4%AA%E5%B4%96%E6%B4%9E%C2%B7%E5%85%A8%E5%9B%BD%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-8": {
+    "name": "周师兄大刀腰片火锅(洪崖洞店)",
+    "url": "https://uri.amap.com/marker?position=106.577985,29.560018&name=%E5%91%A8%E5%B8%88%E5%85%84%E5%A4%A7%E5%88%80%E8%85%B0%E7%89%87%E7%81%AB%E9%94%85%28%E6%B4%AA%E5%B4%96%E6%B4%9E%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-9": {
+    "name": "莲姐火锅(洪崖洞店)",
+    "url": "https://uri.amap.com/marker?position=106.580238,29.561233&name=%E8%8E%B2%E5%A7%90%E7%81%AB%E9%94%85%28%E6%B4%AA%E5%B4%96%E6%B4%9E%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-10": {
+    "name": "茶颜悦色(解放碑步行街店)",
+    "url": "https://uri.amap.com/marker?position=106.574142,29.552361&name=%E8%8C%B6%E9%A2%9C%E6%82%A6%E8%89%B2%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-11": {
+    "name": "霸王茶姬(解放碑协信星光广场店)",
+    "url": "https://uri.amap.com/marker?position=106.580547,29.558658&name=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%28%E8%A7%A3%E6%94%BE%E7%A2%91%E5%8D%8F%E4%BF%A1%E6%98%9F%E5%85%89%E5%B9%BF%E5%9C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-12": {
+    "name": "一只酸奶牛(解放碑大都会临街店)",
+    "url": "https://uri.amap.com/marker?position=106.579316,29.558390&name=%E4%B8%80%E5%8F%AA%E9%85%B8%E5%A5%B6%E7%89%9B%28%E8%A7%A3%E6%94%BE%E7%A2%91%E5%A4%A7%E9%83%BD%E4%BC%9A%E4%B8%B4%E8%A1%97%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-13": {
+    "name": "鲍师傅糕点(重庆临江门店)",
+    "url": "https://uri.amap.com/marker?position=106.574902,29.558021&name=%E9%B2%8D%E5%B8%88%E5%82%85%E7%B3%95%E7%82%B9%28%E9%87%8D%E5%BA%86%E4%B8%B4%E6%B1%9F%E9%97%A8%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-14": {
+    "name": "三样子(解放碑店)",
+    "url": "https://uri.amap.com/marker?position=106.581109,29.559267&name=%E4%B8%89%E6%A0%B7%E5%AD%90%28%E8%A7%A3%E6%94%BE%E7%A2%91%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-2-15": {
+    "name": "小波茶馆·围炉煮茶",
+    "url": "https://uri.amap.com/marker?position=106.577499,29.561075&name=%E5%B0%8F%E6%B3%A2%E8%8C%B6%E9%A6%86%C2%B7%E5%9B%B4%E7%82%89%E7%85%AE%E8%8C%B6&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-1": {
+    "name": "人民解放纪念碑",
+    "url": "https://uri.amap.com/marker?position=106.576977,29.557119&name=%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E7%BA%AA%E5%BF%B5%E7%A2%91&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-2": {
+    "name": "国泰优活城市广场",
+    "url": "https://uri.amap.com/marker?position=106.576237,29.558906&name=%E5%9B%BD%E6%B3%B0%E4%BC%98%E6%B4%BB%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-4": {
+    "name": "魁星楼",
+    "url": "https://uri.amap.com/marker?position=106.573601,29.560192&name=%E9%AD%81%E6%98%9F%E6%A5%BC&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-6": {
+    "name": "洪崖洞民俗风貌区-1号门",
+    "url": "https://uri.amap.com/marker?position=106.579114,29.561962&name=%E6%B4%AA%E5%B4%96%E6%B4%9E%E6%B0%91%E4%BF%97%E9%A3%8E%E8%B2%8C%E5%8C%BA-1%E5%8F%B7%E9%97%A8&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-7": {
+    "name": "戴家巷崖壁步道",
+    "url": "https://uri.amap.com/marker?position=106.576577,29.561711&name=%E6%88%B4%E5%AE%B6%E5%B7%B7%E5%B4%96%E5%A3%81%E6%AD%A5%E9%81%93&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-8": {
+    "name": "洪崖洞民俗风貌区-7号门",
+    "url": "https://uri.amap.com/marker?position=106.577593,29.562029&name=%E6%B4%AA%E5%B4%96%E6%B4%9E%E6%B0%91%E4%BF%97%E9%A3%8E%E8%B2%8C%E5%8C%BA-7%E5%8F%B7%E9%97%A8&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-9": {
+    "name": "千厮门嘉陵江大桥",
+    "url": "https://uri.amap.com/search?keyword=%E5%8D%83%E5%8E%AE%E9%97%A8%E5%98%89%E9%99%B5%E6%B1%9F%E5%A4%A7%E6%A1%A5&city=500000&view=map&src=tripguide&callnative=1"
+  },
+  "day-2-10": {
+    "name": "江北嘴江滩公园",
+    "url": "https://uri.amap.com/marker?position=106.582904,29.571470&name=%E6%B1%9F%E5%8C%97%E5%98%B4%E6%B1%9F%E6%BB%A9%E5%85%AC%E5%9B%AD&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-2-11": {
+    "name": "大剧院地铁站",
+    "url": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%89%A7%E9%99%A2%E5%9C%B0%E9%93%81%E7%AB%99&city=500000&view=map&src=cqguide"
+  },
+  "food-3-1": {
+    "name": "十八梯邓凳面(解放碑总店)",
+    "url": "https://uri.amap.com/marker?position=106.570377,29.554088&name=%E5%8D%81%E5%85%AB%E6%A2%AF%E9%82%93%E5%87%B3%E9%9D%A2%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-4": {
+    "name": "李子坝梁山鸡(公园二鸡哥店)",
+    "url": "https://uri.amap.com/marker?position=106.535622,29.551565&name=%E6%9D%8E%E5%AD%90%E5%9D%9D%E6%A2%81%E5%B1%B1%E9%B8%A1%28%E5%85%AC%E5%9B%AD%E4%BA%8C%E9%B8%A1%E5%93%A5%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-5": {
+    "name": "米氏火鱼·泡椒鱼火锅(李子坝老店)",
+    "url": "https://uri.amap.com/marker?position=106.529911,29.549545&name=%E7%B1%B3%E6%B0%8F%E7%81%AB%E9%B1%BC%C2%B7%E6%B3%A1%E6%A4%92%E9%B1%BC%E7%81%AB%E9%94%85%28%E6%9D%8E%E5%AD%90%E5%9D%9D%E8%80%81%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-6": {
+    "name": "霸王茶姬(重庆渝中鹅岭二厂店)",
+    "url": "https://uri.amap.com/marker?position=106.539652,29.551295&name=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC%28%E9%87%8D%E5%BA%86%E6%B8%9D%E4%B8%AD%E9%B9%85%E5%B2%AD%E4%BA%8C%E5%8E%82%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-7": {
+    "name": "山城羊肉馆·老重庆川菜·非遗地标店",
+    "url": "https://uri.amap.com/marker?position=106.573580,29.554973&name=%E5%B1%B1%E5%9F%8E%E7%BE%8A%E8%82%89%E9%A6%86%C2%B7%E8%80%81%E9%87%8D%E5%BA%86%E5%B7%9D%E8%8F%9C%C2%B7%E9%9D%9E%E9%81%97%E5%9C%B0%E6%A0%87%E5%BA%97&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-8": {
+    "name": "最爱鲜巫山纸包鱼(解放碑总店)",
+    "url": "https://uri.amap.com/marker?position=106.570626,29.556042&name=%E6%9C%80%E7%88%B1%E9%B2%9C%E5%B7%AB%E5%B1%B1%E7%BA%B8%E5%8C%85%E9%B1%BC%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-3-9": {
+    "name": "临江门秀孃串串香(重庆总店)",
+    "url": "https://uri.amap.com/marker?position=106.572133,29.558828&name=%E4%B8%B4%E6%B1%9F%E9%97%A8%E7%A7%80%E5%AD%83%E4%B8%B2%E4%B8%B2%E9%A6%99%28%E9%87%8D%E5%BA%86%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-3-1": {
+    "name": "李子坝单轨穿楼观景平台",
+    "url": "https://uri.amap.com/marker?position=106.537913,29.553623&name=%E6%9D%8E%E5%AD%90%E5%9D%9D%E5%8D%95%E8%BD%A8%E7%A9%BF%E6%A5%BC%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-3-3": {
+    "name": "二厂文创公园-南门",
+    "url": "https://uri.amap.com/marker?position=106.539896,29.550994&name=%E4%BA%8C%E5%8E%82%E6%96%87%E5%88%9B%E5%85%AC%E5%9B%AD-%E5%8D%97%E9%97%A8&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-3-4": {
+    "name": "鹅岭公园",
+    "url": "https://uri.amap.com/marker?position=106.536576,29.549453&name=%E9%B9%85%E5%B2%AD%E5%85%AC%E5%9B%AD&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-3-5": {
+    "name": "零食很忙(重庆渝中较场口店)",
+    "url": "https://uri.amap.com/marker?position=106.571347,29.553633&name=%E9%9B%B6%E9%A3%9F%E5%BE%88%E5%BF%99%28%E9%87%8D%E5%BA%86%E6%B8%9D%E4%B8%AD%E8%BE%83%E5%9C%BA%E5%8F%A3%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-4-4": {
+    "name": "望耳餐厅 龙门浩老街",
+    "url": "https://uri.amap.com/marker?position=106.594963,29.556097&name=%E9%87%8D%E5%BA%86%E6%97%A2%E4%B8%8B%E5%B1%B1%C2%B7SUNYATA%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97%C2%B7%E6%9C%9B%E8%80%B3%E9%A4%90%E5%8E%85&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-4-5": {
+    "name": "下浩里",
+    "url": "https://uri.amap.com/marker?position=106.595520,29.557644&name=%E4%B8%8B%E6%B5%A9%E9%87%8C&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-4-8": {
+    "name": "晓彭肥肠鸡·江湖菜(解放碑总店)",
+    "url": "https://uri.amap.com/marker?position=106.571543,29.558594&name=%E6%99%93%E5%BD%AD%E8%82%A5%E8%82%A0%E9%B8%A1%C2%B7%E6%B1%9F%E6%B9%96%E8%8F%9C%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%80%BB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-4-1": {
+    "name": "上新街地铁站",
+    "url": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%96%B0%E8%A1%97%E5%9C%B0%E9%93%81%E7%AB%99&city=500000&view=map&src=tripguide&callnative=1"
+  },
+  "day-4-3": {
+    "name": "龙门浩老街",
+    "url": "https://uri.amap.com/marker?position=106.594745,29.555967&name=%E9%BE%99%E9%97%A8%E6%B5%A9%E8%80%81%E8%A1%97&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-4-4": {
+    "name": "重庆长江索道南站",
+    "url": "https://uri.amap.com/marker?position=106.593706,29.552645&name=%E9%87%8D%E5%BA%86%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E5%8D%97%E7%AB%99&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-4-6": {
+    "name": "重庆长江索道北站",
+    "url": "https://uri.amap.com/marker?position=106.582809,29.557813&name=%E9%87%8D%E5%BA%86%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E5%8C%97%E7%AB%99&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-5-5": {
+    "name": "江二娃串串香(大同路店)",
+    "url": "https://uri.amap.com/marker?position=106.572217,29.556030&name=%E6%B1%9F%E4%BA%8C%E5%A8%83%E4%B8%B2%E4%B8%B2%E9%A6%99%28%E5%A4%A7%E5%90%8C%E8%B7%AF%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-5-7": {
+    "name": "鹞子丘眼镜火锅(建北八支路店)",
+    "url": "https://uri.amap.com/marker?position=106.527769,29.580742&name=%E9%B9%9E%E5%AD%90%E4%B8%98%E7%9C%BC%E9%95%9C%E7%81%AB%E9%94%85%28%E5%BB%BA%E5%8C%97%E5%85%AB%E6%94%AF%E8%B7%AF%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-5-8": {
+    "name": "放牛崽板凳面(观音桥好吃街A区店)",
+    "url": "https://uri.amap.com/marker?position=106.533867,29.576738&name=%E6%94%BE%E7%89%9B%E5%B4%BD%E6%9D%BF%E5%87%B3%E9%9D%A2%28%E8%A7%82%E9%9F%B3%E6%A1%A5%E5%A5%BD%E5%90%83%E8%A1%97A%E5%8C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-5-9": {
+    "name": "朱儿面庄(洋河三路店)",
+    "url": "https://uri.amap.com/marker?position=106.532383,29.584209&name=%E6%9C%B1%E5%84%BF%E9%9D%A2%E5%BA%84%28%E6%B4%8B%E6%B2%B3%E4%B8%89%E8%B7%AF%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-5-1": {
+    "name": "领事巷8号",
+    "url": "https://uri.amap.com/marker?position=106.565663,29.552400&name=%E9%A2%86%E4%BA%8B%E5%B7%B78%E5%8F%B7&coordinate=gaode&src=cqguide"
+  },
+  "day-5-2": {
+    "name": "山城步道",
+    "url": "https://uri.amap.com/marker?position=106.566587,29.550548&name=%E5%B1%B1%E5%9F%8E%E6%AD%A5%E9%81%93&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-5-4": {
+    "name": "观音桥地铁站",
+    "url": "https://uri.amap.com/search?keyword=%E8%A7%82%E9%9F%B3%E6%A1%A5%E5%9C%B0%E9%93%81%E7%AB%99&city=500000&view=map&src=tripguide&callnative=1"
+  },
+  "day-5-5": {
+    "name": "新世纪百货阳光世纪奥特莱斯",
+    "url": "https://uri.amap.com/marker?position=106.534718,29.575959&name=%E6%96%B0%E4%B8%96%E7%BA%AA%E7%99%BE%E8%B4%A7%E9%98%B3%E5%85%89%E4%B8%96%E7%BA%AA%E5%A5%A5%E7%89%B9%E8%8E%B1%E6%96%AF&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-5-6": {
+    "name": "MINISO LAND(重庆观音桥步行街店)",
+    "url": "https://uri.amap.com/marker?position=106.533381,29.574752&name=MINISO%20LAND%28%E9%87%8D%E5%BA%86%E8%A7%82%E9%9F%B3%E6%A1%A5%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-5-7": {
+    "name": "好特卖HotMaxx(盈嘉中心店)",
+    "url": "https://uri.amap.com/marker?position=106.533590,29.573227&name=%E5%A5%BD%E7%89%B9%E5%8D%96HotMaxx%28%E7%9B%88%E5%98%89%E4%B8%AD%E5%BF%83%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-5-8": {
+    "name": "观音桥好吃街(星天广场店)",
+    "url": "https://uri.amap.com/marker?position=106.533912,29.576564&name=%E8%A7%82%E9%9F%B3%E6%A1%A5%E5%A5%BD%E5%90%83%E8%A1%97%28%E6%98%9F%E5%A4%A9%E5%B9%BF%E5%9C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-4": {
+    "name": "火焰里牛排海鲜烤肉自助(重庆来福士金标店)",
+    "url": "https://uri.amap.com/marker?position=106.586085,29.565428&name=%E7%81%AB%E7%84%B0%E9%87%8C%E7%89%9B%E6%8E%92%E6%B5%B7%E9%B2%9C%E7%83%A4%E8%82%89%E8%87%AA%E5%8A%A9%28%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB%E9%87%91%E6%A0%87%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-5": {
+    "name": "芸笙·川菜名門江景餐厅(来福士店)",
+    "url": "https://uri.amap.com/marker?position=106.586482,29.565703&name=%E8%8A%B8%E7%AC%99%C2%B7%E5%B7%9D%E8%8F%9C%E5%90%8D%E9%96%80%E6%B1%9F%E6%99%AF%E9%A4%90%E5%8E%85%28%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-6": {
+    "name": "小大董·烤鸭(重庆首店·江景餐厅·来福士店)",
+    "url": "https://uri.amap.com/marker?position=106.586083,29.565313&name=%E5%B0%8F%E5%A4%A7%E8%91%A3%C2%B7%E7%83%A4%E9%B8%AD%28%E9%87%8D%E5%BA%86%E9%A6%96%E5%BA%97%C2%B7%E6%B1%9F%E6%99%AF%E9%A4%90%E5%8E%85%C2%B7%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-7": {
+    "name": "重庆老字号小吃城(重庆江北国际机场店)",
+    "url": "https://uri.amap.com/marker?position=106.653875,29.709424&name=%E9%87%8D%E5%BA%86%E8%80%81%E5%AD%97%E5%8F%B7%E5%B0%8F%E5%90%83%E5%9F%8E%28%E9%87%8D%E5%BA%86%E6%B1%9F%E5%8C%97%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-8": {
+    "name": "麦当劳(江北T3机场安检外店)",
+    "url": "https://uri.amap.com/marker?position=106.654756,29.708925&name=%E9%BA%A6%E5%BD%93%E5%8A%B3%28%E6%B1%9F%E5%8C%97T3%E6%9C%BA%E5%9C%BA%E5%AE%89%E6%A3%80%E5%A4%96%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "food-6-9": {
+    "name": "星巴克(重庆T3值机大厅臻选店)",
+    "url": "https://uri.amap.com/marker?position=106.655290,29.710299&name=%E6%98%9F%E5%B7%B4%E5%85%8B%28%E9%87%8D%E5%BA%86T3%E5%80%BC%E6%9C%BA%E5%A4%A7%E5%8E%85%E8%87%BB%E9%80%89%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-6-2": {
+    "name": "重庆朝天门广场",
+    "url": "https://uri.amap.com/marker?position=106.587871,29.566799&name=%E9%87%8D%E5%BA%86%E6%9C%9D%E5%A4%A9%E9%97%A8%E5%B9%BF%E5%9C%BA&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "day-6-4": {
+    "name": "重庆来福士",
+    "url": "https://uri.amap.com/marker?position=106.587123,29.565016&name=%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-1": {
+    "name": "HARMAY话梅(国泰优活城市广场店)",
+    "url": "https://uri.amap.com/marker?position=106.576092,29.558628&name=HARMAY%E8%AF%9D%E6%A2%85%28%E5%9B%BD%E6%B3%B0%E4%BC%98%E6%B4%BB%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-2": {
+    "name": "WOW COLOUR(解放碑步行街店)",
+    "url": "https://uri.amap.com/marker?position=106.577624,29.558369&name=WOW%20COLOUR%28%E8%A7%A3%E6%94%BE%E7%A2%91%E6%AD%A5%E8%A1%8C%E8%A1%97%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-3": {
+    "name": "Ole精品超市(重庆解放碑店)",
+    "url": "https://uri.amap.com/marker?position=106.576914,29.557934&name=Ole%E7%B2%BE%E5%93%81%E8%B6%85%E5%B8%82%28%E9%87%8D%E5%BA%86%E8%A7%A3%E6%94%BE%E7%A2%91%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-4": {
+    "name": "MINISO LAND(重庆解放碑店)",
+    "url": "https://uri.amap.com/marker?position=106.578577,29.559633&name=MINISO%20LAND%28%E9%87%8D%E5%BA%86%E8%A7%A3%E6%94%BE%E7%A2%91%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-6": {
+    "name": "好想来品牌零食(民生路店)",
+    "url": "https://uri.amap.com/marker?position=106.568516,29.557049&name=%E5%A5%BD%E6%83%B3%E6%9D%A5%E5%93%81%E7%89%8C%E9%9B%B6%E9%A3%9F%28%E6%B0%91%E7%94%9F%E8%B7%AF%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-9": {
+    "name": "泡泡玛特POPMART(大融城店)",
+    "url": "https://uri.amap.com/marker?position=106.533114,29.575639&name=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9POPMART%28%E5%A4%A7%E8%9E%8D%E5%9F%8E%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-11": {
+    "name": "泡泡玛特POPMART(来福士店)",
+    "url": "https://uri.amap.com/marker?position=106.587845,29.565563&name=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9POPMART%28%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-12": {
+    "name": "THE COLORIST调色师(重庆来福士广场店)",
+    "url": "https://uri.amap.com/marker?position=106.586729,29.565293&name=THE%20COLORIST%E8%B0%83%E8%89%B2%E5%B8%88%28%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%B9%BF%E5%9C%BA%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-13": {
+    "name": "超食代生活超市(来福士店)",
+    "url": "https://uri.amap.com/marker?position=106.588227,29.564312&name=%E8%B6%85%E9%A3%9F%E4%BB%A3%E7%94%9F%E6%B4%BB%E8%B6%85%E5%B8%82%28%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shop-16": {
+    "name": "茶颜悦色(重庆江北机场T3A以梦为马游园会店)",
+    "url": "https://uri.amap.com/marker?position=106.656044,29.708725&name=%E8%8C%B6%E9%A2%9C%E6%82%A6%E8%89%B2%28%E9%87%8D%E5%BA%86%E6%B1%9F%E5%8C%97%E6%9C%BA%E5%9C%BAT3A%E4%BB%A5%E6%A2%A6%E4%B8%BA%E9%A9%AC%E6%B8%B8%E5%9B%AD%E4%BC%9A%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  }
+}

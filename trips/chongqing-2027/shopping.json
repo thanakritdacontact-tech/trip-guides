@@ -1,0 +1,356 @@
+{
+  "stores": [
+    {
+      "time": "Day 2",
+      "title": "HARMAY",
+      "body": "สกินแคร์ที่ PARK108",
+      "pic": "images/20-7.webp",
+      "caption": "ภาพตัวอย่าง HARMAY จากเมืองอื่น",
+      "location": "shop-1"
+    },
+    {
+      "time": "Day 2",
+      "title": "WOW COLOUR",
+      "body": "เครื่องสำอางจีนย่านเจี่ยฟางเปย",
+      "pic": "images/20-6.webp",
+      "caption": "WOW Colour",
+      "location": "shop-2"
+    },
+    {
+      "time": "Day 2",
+      "title": "Olé",
+      "body": "ขนมและของกินที่ Times Square",
+      "pic": "images/20-3.webp",
+      "caption": "ภาพประกอบ MINISO LAND ย่านเจี่ยฟางเปย",
+      "location": "shop-3"
+    },
+    {
+      "time": "Day 2",
+      "title": "MINISO LAND",
+      "body": "สาขา 2077 ใกล้หงหยาต้ง",
+      "pic": "images/20-3.webp",
+      "location": "shop-4"
+    },
+    {
+      "time": "16:30",
+      "title": "ซื้อขนมที่เจียวฉ่างโข่ว",
+      "body": "แวะ Busy For You เลือกห่อเล็กมาลองก่อนซื้อฝากหลายชิ้น",
+      "ref": "https://www.tiktok.com/@anyaarayaaa/video/7645232213507738898",
+      "pic": "images/20-0.webp",
+      "caption": "Busy For You",
+      "location": "day-3-5"
+    },
+    {
+      "time": "Day 3",
+      "title": "ห่าวเสี่ยงไหล",
+      "body": "ขนมสาขา Minsheng Road",
+      "ref": "https://www.tiktok.com/@mmmimixwu/video/7649381701294017813",
+      "pic": "images/20-1.webp",
+      "location": "shop-6"
+    },
+    {
+      "time": "13:30",
+      "title": "Sunshine Mall",
+      "body": "เผื่อเวลา 2 ชั่วโมงสำหรับรองเท้าและเสื้อผ้ากีฬา เช็กรหัสรุ่นและราคาที่ไทยก่อนจ่าย",
+      "ref": "https://www.tiktok.com/@anyaarayaaa/video/7643835703209594119",
+      "pic": "images/19-0.webp",
+      "location": "day-5-5"
+    },
+    {
+      "time": "15:30",
+      "title": "MINISO LAND",
+      "body": "เลือกของใช้และของสะสม แล้วค่อยแวะ POP MART ในย่านเดียวกัน",
+      "pic": "images/20-3.webp",
+      "caption": "ภาพประกอบ MINISO LAND",
+      "location": "day-5-6"
+    },
+    {
+      "time": "Day 5",
+      "title": "POP MART",
+      "body": "สาขากวนอินเฉียว",
+      "pic": "images/22-5.webp",
+      "caption": "ภาพประกอบ POP MART",
+      "location": "shop-9"
+    },
+    {
+      "time": "16:30",
+      "title": "HotMaxx",
+      "body": "มองหาขนมและมาสก์ลดราคา เช็กวันหมดอายุก่อนซื้อ",
+      "pic": "images/20-2.webp",
+      "caption": "ภาพตัวอย่าง · HotMaxx",
+      "location": "day-5-7"
+    },
+    {
+      "time": "Day 6",
+      "title": "POP MART",
+      "body": "ราฟเฟิลส์ ชั้น L1",
+      "pic": "images/22-5.webp",
+      "caption": "ภาพประกอบ POP MART",
+      "location": "shop-11"
+    },
+    {
+      "time": "Day 6",
+      "title": "The Colorist",
+      "body": "เครื่องสำอางใน Raffles City",
+      "pic": "images/20-8.webp",
+      "location": "shop-12"
+    },
+    {
+      "time": "Day 6",
+      "title": "ซูเปอร์เฉาสือไต้",
+      "body": "ของฝากรอบสุดท้าย",
+      "pic": "images/20-4.webp",
+      "caption": "ภาพตัวอย่าง · ซูเปอร์มาร์เก็ตจากเมืองอื่น",
+      "location": "shop-13"
+    },
+    {
+      "time": "Day 2",
+      "title": "PARK108",
+      "body": "รวม HARMAY และร้านเครื่องสำอางในย่านเจี่ยฟางเปย",
+      "pic": "images/20-3.webp",
+      "caption": "ภาพประกอบ MINISO LAND ในย่านเจี่ยฟางเปย",
+      "location": "day-2-2"
+    },
+    {
+      "time": "Day 6",
+      "title": "Raffles City",
+      "body": "เดินห้างหลังมื้อเที่ยงและแวะถ่ายรูปตัวอาคารก่อนกลับ",
+      "pic": "images/20-4.webp",
+      "caption": "ภาพตัวอย่าง · ซูเปอร์มาร์เก็ตจากเมืองอื่น",
+      "location": "day-6-4"
+    },
+    {
+      "time": "Day 6",
+      "title": "Sexy Tea สาขา T3A",
+      "body": "เช็กของฝากและชาซองก่อนกลับ",
+      "pic": "images/20-5.webp",
+      "caption": "ตัวอย่างชาซองที่หน้าร้าน",
+      "location": "shop-16"
+    },
+    {
+      "time": "Day 2",
+      "title": "ของฝากย่านเจี่ยฟางเปย",
+      "body": "สำรวจร้านในย่านคนเดินและเช็กราคาจากหลายร้านก่อนซื้อ",
+      "pic": "images/20-9.webp",
+      "caption": "ย่านช้อปปิ้งฉงชิ่ง",
+      "location": "day-2-1"
+    }
+  ],
+  "gifts": [
+    {
+      "time": "ของกิน",
+      "title": "เครื่องหม้อไฟ เฉียวโถว",
+      "body": "Olé หรือเจียวฉ่างโข่ว",
+      "cn": "桥头火锅底料",
+      "pic": "images/21-0.webp",
+      "source": "https://shopee.com.my/"
+    },
+    {
+      "time": "ของกิน",
+      "title": "เครื่องหม้อไฟ เต๋อจวง",
+      "body": "Olé และซูเปอร์มาร์เก็ต",
+      "cn": "德庄火锅底料",
+      "pic": "images/21-1.webp",
+      "source": "https://tao.hooos.com/goods_578537886403.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "บะหมี่ฉงชิ่งแบบซอง",
+      "body": "ซูเปอร์มาร์เก็ตและร้านของฝาก",
+      "cn": "重庆小面",
+      "pic": "images/21-2.webp",
+      "source": "https://www.suning.com/item/0000000000/12376999314.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "วุ้นเส้นเปรี้ยวเผ็ดแบบถ้วย",
+      "body": "เลือกรสเผ็ดน้อยได้ตามชอบ",
+      "cn": "酸辣粉",
+      "pic": "images/21-3.webp",
+      "source": "https://shandiancang.waimai.meituan.com/Product/Detail/52414"
+    },
+    {
+      "time": "ของกิน",
+      "title": "ถั่วปากอ้ารสเผ็ด",
+      "body": "ร้านขนม เลือกถุงเล็กเพื่อลองรสชาติ",
+      "cn": "重庆怪味胡豆",
+      "pic": "images/21-4.webp",
+      "source": "https://detail.1688.com/offer/627366622250.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "เต้าหู้แห้งหม่าล่า",
+      "body": "Busy For You และห่าวเสี่ยงไหล",
+      "cn": "麻辣豆腐干",
+      "pic": "images/21-5.webp",
+      "source": "https://www.taobao.com/list/item/Zi9pc1hQQjZJMTI2RE8wKy9IWE1tdz09.htm"
+    },
+    {
+      "time": "ของกิน",
+      "title": "ถั่วลิสงหม่าล่า",
+      "body": "เช็กฉลากและส่วนผสมก่อนซื้อ",
+      "cn": "麻辣花生",
+      "pic": "images/21-6.webp",
+      "source": "https://ca.world.taobao.com/item/aFRNQVVDUkM2dHU2L0xPQzVVZ2MrUT09.htm"
+    },
+    {
+      "time": "ของกิน",
+      "title": "พุทราสอดไส้นม",
+      "body": "ร้านขนม หรือ HotMaxx",
+      "cn": "夹心枣 · 奶枣",
+      "pic": "images/21-7.webp",
+      "source": "https://goods.taobao.com/t/zaoleizhipin_3010/4f8630043a9eb8eb2c85b4cb00d55f30.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "เว่ยหลง ต้าเมี่ยนจิน",
+      "body": "ร้านสะดวกซื้อหรือร้านขนม",
+      "cn": "卫龙辣条 · 大面筋",
+      "pic": "images/21-8.webp",
+      "source": "https://detail.1688.com/offer/998603531074.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "เลย์รสแตงกวา",
+      "body": "ซูเปอร์มาร์เก็ตและร้านสะดวกซื้อ",
+      "cn": "黄瓜味薯片",
+      "pic": "images/21-9.webp",
+      "source": "https://item.jd.com/10190992762077.html"
+    },
+    {
+      "time": "ของกิน",
+      "title": "ข้าวพองเจียงจิน",
+      "body": "ร้านของฝาก ระวังแตกในกระเป๋า",
+      "cn": "江津米花糖",
+      "pic": "images/21-10.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiangjin_Mihuatang.jpg"
+    },
+    {
+      "time": "ของกิน",
+      "title": "หมาฮวา เฉินชางอิน",
+      "body": "ซื้อแบบกล่องที่ฉือชี่โข่วถ้าแวะไป",
+      "cn": "陈昌银麻花",
+      "pic": "images/21-11.webp",
+      "source": "https://wiki.smzdm.com/p/prjdzxg/"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "ผักดองอูเจียง",
+      "body": "ซองเล็กไว้กินกับข้าวต้ม",
+      "cn": "乌江榨菜",
+      "pic": "images/22-0.webp",
+      "source": "https://shandiancang.waimai.meituan.com/Product/Detail/17126"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "ผงพริกจิ้ม",
+      "body": "แพ็กสองชั้นกันกลิ่น",
+      "cn": "干蘸料",
+      "pic": "images/22-1.webp",
+      "source": "https://tao.hooos.com/goods_641888769613.html"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "ชาซองของ Sexy Tea",
+      "body": "หน้าร้านชา ลองถามที่สาขา T3A",
+      "cn": "茶颜悦色 茶包",
+      "pic": "images/20-5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%B6%E9%A2%9C%E6%82%A6%E8%89%B2%E4%B9%8B%E5%94%AE%E5%8D%96%E7%89%A9%E5%93%81_01.jpg"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "กาแฟซอง Luckin",
+      "body": "ดูที่ซูเปอร์มาร์เก็ต",
+      "cn": "瑞幸 速溶咖啡",
+      "pic": "images/22-3.webp",
+      "source": "https://detail.1688.com/offer/976850219383.html"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "เครื่องสำอางจีน",
+      "body": "ลองสีที่ Wow Colour หรือ HARMAY",
+      "cn": "橘朵 · 酵色 · 卡姿兰",
+      "pic": "images/22-4.webp",
+      "source": "https://www.iqingyan.cn/Details.aspx?id=65309&type=1"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "กล่องสุ่ม POP MART",
+      "body": "Raffles City และกวนอินเฉียว เทียบราคาไทยก่อนซื้อ",
+      "cn": "泡泡玛特 盲盒",
+      "pic": "images/22-5.webp",
+      "source": "https://detail.1688.com/offer/770633372666.html"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "ของสะสม MINISO LAND",
+      "body": "เจี่ยฟางเปยและกวนอินเฉียว",
+      "cn": "名创优品",
+      "pic": "images/20-3.webp",
+      "source": "https://miniso.cn/brand/news_186.html"
+    },
+    {
+      "time": "ของฝาก",
+      "title": "รองเท้ากีฬาราคาเอาต์เล็ต",
+      "body": "เช็กรหัสรุ่นที่ Sunshine Mall ก่อนเทียบราคา",
+      "cn": "奥特莱斯 · 安踏 · 李宁",
+      "pic": "images/19-2.webp",
+      "source": "https://www.tiktok.com/@anyaarayaaa/video/7643835703209594119"
+    }
+  ],
+  "prices": {
+    "title": "เทียบราคาก่อนซื้อ",
+    "note": "ราคาออนไลน์ตัวอย่าง 18 ธ.ค. 2026 · คิดที่ ¥1 ประมาณ ฿5.07 ควรตรวจรหัสรุ่นและราคาอีกครั้งที่ร้าน",
+    "head": [
+      "รุ่นและรหัส",
+      "ราคาในจีน",
+      "ราคาไทย"
+    ],
+    "rows": [
+      [
+        "adidas Samba OG · B75806",
+        "¥459 ≈ ฿2,327",
+        "฿3,800"
+      ],
+      [
+        "Crocs Classic Clog · 10001-001",
+        "¥245 ≈ ฿1,242",
+        "฿1,971"
+      ],
+      [
+        "adidas Train Essentials · IB8150",
+        "¥135.85 ≈ ฿689",
+        "฿880"
+      ],
+      [
+        "Nike Pegasus 41 · FD2722-001",
+        "¥540.55 ≈ ฿2,741",
+        "฿2,600"
+      ],
+      [
+        "Uniqlo U AIRism · 475355",
+        "¥99 ≈ ฿502",
+        "฿490"
+      ]
+    ],
+    "photos": [
+      [
+        "images/19-0.webp",
+        "Sunshine Mall"
+      ],
+      [
+        "images/19-1.webp",
+        "ป้ายราคาในคลิป ¥159"
+      ],
+      [
+        "images/19-2.webp",
+        "ป้ายราคาในคลิป ¥339"
+      ]
+    ],
+    "tips": [
+      "เริ่มที่ Li-Ning และ Anta แล้วดู Skechers ถ้าต้องการรองเท้าเดิน ลองกับถุงเท้าที่ใช้จริงและเช็กความกว้างหน้าเท้า",
+      "ถ่ายป้ายรหัสรุ่น 货号 แล้วเทียบราคาหลังส่วนลดในไทย ป้าย ¥159 กับ ¥339 เป็นตัวอย่างจากคลิปเดิม",
+      "ถามส่วนลดว่า 还有折扣吗？ ถ้าเจอป้าย 两件八折 หมายถึงซื้อ 2 ชิ้นลด 20%"
+    ]
+  }
+}
