@@ -306,5 +306,9 @@
   "shop-16": {
     "name": "茶颜悦色(重庆江北机场T3A以梦为马游园会店)",
     "url": "https://uri.amap.com/marker?position=106.656044,29.708725&name=%E8%8C%B6%E9%A2%9C%E6%82%A6%E8%89%B2%28%E9%87%8D%E5%BA%86%E6%B1%9F%E5%8C%97%E6%9C%BA%E5%9C%BAT3A%E4%BB%A5%E6%A2%A6%E4%B8%BA%E9%A9%AC%E6%B8%B8%E5%9B%AD%E4%BC%9A%E5%BA%97%29&coordinate=gaode&src=tripguide&callnative=1"
+  },
+  "shibati-beer": {
+    "name": "十八梯青岛啤酒交易所",
+    "url": "https://uri.amap.com/search?keyword=%E5%8D%81%E5%85%AB%E6%A2%AF%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E4%BA%A4%E6%98%93%E6%89%80&city=500000&view=map&src=tripguide&callnative=1"
   }
 }
